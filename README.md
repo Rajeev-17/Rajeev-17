@@ -1,11 +1,11 @@
 <table>
 <tr>
-<td width="40%" valign="top" align="center">
+<td width="360" valign="top" align="center">
 
-<img src="./Yuji Itadori Minimal Wallpaper _ Jujutsu Kaisen Red Aesthetic Anime 4K.jpg" alt="Profile banner" width="100%" />
+<img src="./download (4).jpg" alt="Profile image" width="330" />
 
 </td>
-<td width="60%" valign="top">
+<td valign="top">
 
 # Hey there! 👋
 
