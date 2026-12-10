@@ -1,59 +1,95 @@
-<div align="center">
+<table>
+<tr>
+<td width="300" valign="top" align="center">
 
-<img src="./banner.jpg" alt="Coding Banner" width="100%" />
+<img src="https://github.com/Rajeev-17.png" width="220" style="border-radius:50%" alt="Rajeev Singh" />
 
-# Hi, I'm Rajeev Singh 👋
+<h2>Rajeev Singh</h2>
+<p><b>Rajeev-17</b> · he/him</p>
 
-### Web Developer | MERN Stack | Web3 & Generative AI
+<p><i>Building web apps that scale, and exploring AI & Web3.</i></p>
 
-[![Email](https://img.shields.io/badge/Email-rajeevsingh6994%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rajeevsingh6994@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rajeev17-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajeev17)
-[![GitHub](https://img.shields.io/badge/GitHub-Rajeev--17-181717?style=flat&logo=github&logoColor=white)](https://github.com/Rajeev-17)
+<p>📍 India<br/>
+🔗 <a href="https://linkedin.com/in/rajeev17">linkedin.com/in/rajeev17</a></p>
 
-</div>
+<hr/>
 
----
+<p><b>🏅 Achievements</b></p>
+<p>🥉 3rd Place, Hack With Uttar Pradesh<br/>
+🎯 VP, Technovate Coding Club</p>
 
-## 🚀 About Me
+<hr/>
 
-B.Tech student aur aspiring Full-Stack Developer. Main modern web applications banana pasand karta hoon, jo React, Node.js aur MongoDB par based hon. Abhi main **Web3**, **Generative AI** aur **AI-powered apps** explore kar raha hoon.
+<p><b>🎓 Education</b></p>
+<p>B.Tech, Sunder Deep Engineering College<br/>
+2023 – 2027</p>
 
-## 🛠️ Tech Stack
+</td>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+<td valign="top">
 
-## 💡 Featured Projects
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=700&lines=i'm+rajeev+singh;web+developer+%7C+mern+stack;web3+%26+generative+ai+explorer" alt="typing intro" />
 
-- **AI Media Detector**: Hugging Face API aur computer-vision models se AI-generated images/videos detect karne wali app
-- **ITI Admin Panel**: MERN stack par bani technician registration aur record management app (MongoDB Atlas + Cloudinary)
-- **Versatile Website Builder**: Reusable components ke saath responsive website builder concept
-- **Tosa UI/UX Library**: Developer-friendly reusable UI component library
+<p><b>Stack:</b> javascript · react · node.js · express · mongodb · tailwind · rest apis · web3 · generative ai</p>
 
-## 🏆 Achievements
+<p>
+<a href="https://github.com/Rajeev-17">github</a> ·
+<a href="mailto:rajeevsingh6994@gmail.com">email</a> ·
+<a href="https://linkedin.com/in/rajeev17">linkedin</a>
+</p>
 
-- 🥉 **3rd Place** at Hack With Uttar Pradesh (National-Level Hackathon)
-- 🎓 **Vice President**, Technovate Coding Club, Sunder Deep Engineering College
+<p>&gt; <b>currently building:</b> an AI media detector that flags potentially AI-generated images and videos using Hugging Face models.</p>
 
-## 🌱 Currently Learning
+<p>I'm a B.Tech student who enjoys turning ideas into modern, user-focused products. Most of my time goes into frontend interfaces, REST APIs, and database integrations with React, Node.js, Express, and MongoDB.</p>
 
-`Data Structures & Algorithms` • `Advanced Web Development` • `Web3 Development`
+<p>I'm especially interested in AI-powered applications, computer vision, and Web3. I like building things end to end and learning by shipping small, real projects.</p>
 
-## 📫 Let's Connect
+<p>right now I'm strengthening my <b>DSA</b> and <b>advanced web development</b> skills, and exploring how generative AI can power better user experiences.</p>
 
-Agar aap kisi project par collaborate karna chahte hain ya tech par baat karni hai, to mujhe zaroor contact karein!
+<p><b>🚀 Experience & Leadership</b></p>
+<ul>
+<li><b>Vice President</b>, Technovate Coding Club: coordinating technical events and student coding activities.</li>
+<li><b>Hackathon:</b> 3rd place at a national-level hackathon, Hack With Uttar Pradesh.</li>
+</ul>
 
----
+<p><b>🛠 Featured projects</b></p>
+<ul>
+<li><b>AI Media Detector</b>: React, Node.js, Hugging Face API, ViT/CLIP models</li>
+<li><b>ITI Admin Panel</b>: MERN stack, MongoDB Atlas, Cloudinary</li>
+<li><b>Tosa UI/UX Library</b>: reusable React component library</li>
+<li><b>Versatile Website Builder</b>: React, Tailwind CSS</li>
+</ul>
 
-<div align="center">
+</td>
+</tr>
+</table>
 
-⭐ Thanks for visiting my profile! ⭐
+<br/>
 
-</div>
+<h3>📌 Pinned</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<b>AI Media Detector</b> · <i>Public</i><br/>
+<sub>Detects potentially AI-generated images and videos using Hugging Face models.</sub><br/>
+<sub>🟨 JavaScript</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>ITI Admin Panel</b> · <i>Public</i><br/>
+<sub>Technician registration and record management with MERN, MongoDB Atlas, and Cloudinary.</sub><br/>
+<sub>🟨 JavaScript</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Rajeev-17&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajeev-17&layout=compact&theme=default&hide_border=true" alt="Top languages" />
+</p>
