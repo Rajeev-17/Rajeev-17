@@ -2,7 +2,7 @@
 <tr>
 <td width="360" valign="top" align="center">
 
-<img src="./download (4).jpg" alt="Profile image" width="330" />
+<img src="./download (8).jpg" alt="Profile image" width="330" />
 
 </td>
 <td valign="top">
