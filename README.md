@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./The story of you lives on, Gulshan (_ @SushantSinghRajput 📸💯♾️🔭🌈🥰🤍🌌 _GoodBye2024 __Missing Your Presence SSR 🫂_#ForeverInOurHearts __#SushantSinghRajput_@shwetasinghkirti __#RememberingSushant _#JusticeForS.jpg" alt="Reading banner" width="100%" />
+  <img src="./Yuji Itadori Minimal Wallpaper _ Jujutsu Kaisen Red Aesthetic Anime 4K.jpg" alt="Reading banner" width="100%" />
 </p>
 
 # Hey there! 👋
