@@ -2,45 +2,64 @@
 <tr>
 <td width="60%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=600&lines=i'm+rajeev+singh;web+developer+%7C+mern+stack" alt="typing intro" />
+<h1>Hey, I'm Rajeev Singh 👋</h1>
 
-<p>building web apps that feel fast and look good.</p>
+<h3>Web Developer · MERN Stack · Web3 & Generative AI</h3>
 
-<p><b>stack:</b> javascript · react · node.js · express · mongodb · tailwind · rest apis · web3 · generative ai</p>
+<p><i>Building modern web apps, and exploring where AI and Web3 fit in.</i></p>
 
 <p>
-<a href="https://github.com/Rajeev-17">github</a> ·
-<a href="mailto:rajeevsingh6994@gmail.com">email</a> ·
-<a href="https://linkedin.com/in/rajeev17">linkedin</a>
+<a href="https://linkedin.com/in/rajeev17"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rajeevsingh6994@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Rajeev-17"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p>&gt; <b>currently building:</b> an ai media detector that flags potentially ai-generated images and videos, using hugging face models.</p>
+<h3>👨‍💻 About Me</h3>
 
-<p>i'm a b.tech student at sunder deep engineering college (2023–2027). i enjoy turning ideas into modern, user-focused products, mostly with react on the frontend and node/express + mongodb on the backend.</p>
-
-<p>i'm most curious about ai-powered apps, computer vision, and web3. i learn fastest by building small projects and shipping them end to end.</p>
-
-<p>right now i'm working on my dsa and advanced web development, and exploring how generative ai can make user experiences better.</p>
-
-<p><b>leadership & achievements</b></p>
 <ul>
-<li><b>vice president</b>, technovate coding club: organizing technical events and student coding activities.</li>
-<li><b>3rd place</b>, hack with uttar pradesh (national-level hackathon).</li>
+<li>🎓 B.Tech student at Sunder Deep Engineering College (2023–2027)</li>
+<li>💻 Full-stack developer working with React, Node.js, Express, and MongoDB</li>
+<li>🤖 Exploring generative AI, computer vision, and Web3</li>
+<li>🔭 <b>Currently building:</b> an AI Media Detector that flags potentially AI-generated images and videos</li>
+<li>🌱 <b>Currently learning:</b> Data Structures & Algorithms, advanced web development, and Web3</li>
 </ul>
 
-<p><b>featured projects</b></p>
+<h3>🛠 Tech Stack</h3>
+
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+<h3>🚀 Featured Projects</h3>
+
 <ul>
-<li><b>ai media detector</b>: react, node.js, hugging face api, vit/clip models</li>
-<li><b>iti admin panel</b>: mern stack, mongodb atlas, cloudinary</li>
-<li><b>tosa ui/ux library</b>: reusable react component library</li>
-<li><b>versatile website builder</b>: react, tailwind css</li>
+<li><b>AI Media Detector</b>: React, Node.js, Hugging Face API, ViT/CLIP models</li>
+<li><b>ITI Admin Panel</b>: MERN stack, MongoDB Atlas, Cloudinary</li>
+<li><b>Tosa UI/UX Library</b>: reusable React component library</li>
+<li><b>Versatile Website Builder</b>: React, Tailwind CSS</li>
+</ul>
+
+<h3>🏆 Achievements</h3>
+
+<ul>
+<li>🥉 <b>3rd Place</b>, Hack With Uttar Pradesh (national-level hackathon)</li>
+<li>🎯 <b>Vice President</b>, Technovate Coding Club</li>
 </ul>
 
 </td>
 
 <td width="40%" valign="top" align="center">
 
-<img src="https://github.com/Rajeev-17.png" width="100%" alt="Rajeev Singh" />
+<img src="./assets/side.jpg" width="100%" alt="Reading illustration" />
 
 </td>
 </tr>
