@@ -2,13 +2,13 @@
 <tr>
 <td width="40%" valign="top" align="center">
 
-<img src="./assets/side.jpg" width="100%" alt="Reading illustration" />
+<img src="./assets/cover.jpg" width="100%" alt="Profile artwork" />
 
 </td>
 
 <td width="60%" valign="top">
 
-<h1>Hey, I'm Rajeev Singh 👋</h1>
+<h1>Hi, I'm Rajeev Singh 👋</h1>
 
 <h3>Web Developer · MERN Stack · Web3 & Generative AI</h3>
 
@@ -28,6 +28,7 @@
 <li>🤖 Exploring generative AI, computer vision, and Web3</li>
 <li>🔭 <b>Currently building:</b> an AI Media Detector that flags potentially AI-generated images and videos</li>
 <li>🌱 <b>Currently learning:</b> Data Structures & Algorithms, advanced web development, and Web3</li>
+<li>🤝 <b>Open to:</b> collaborations on web apps, AI tools, and hackathon projects</li>
 </ul>
 
 <h3>🛠 Tech Stack</h3>
