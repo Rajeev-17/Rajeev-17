@@ -9,7 +9,7 @@
 
 # Hey there! 👋
 
-I'm **Rajeev Singh**, a Web Developer and B.Tech student based in **India**.
+I'm **[Rajeev Singh](https://nolbu-17.vercel.app/)**, a Web Developer and B.Tech student based in **India**.
 
 I build modern web applications with the MERN stack, and I'm exploring **Web3** and **Generative AI**.
 
