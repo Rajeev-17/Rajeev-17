@@ -1,5 +1,11 @@
 <table>
 <tr>
+<td width="40%" valign="top" align="center">
+
+<img src="./assets/side.jpg" width="100%" alt="Reading illustration" />
+
+</td>
+
 <td width="60%" valign="top">
 
 <h1>Hey, I'm Rajeev Singh 👋</h1>
@@ -54,12 +60,6 @@
 <li>🥉 <b>3rd Place</b>, Hack With Uttar Pradesh (national-level hackathon)</li>
 <li>🎯 <b>Vice President</b>, Technovate Coding Club</li>
 </ul>
-
-</td>
-
-<td width="40%" valign="top" align="center">
-
-<img src="./assets/side.jpg" width="100%" alt="Reading illustration" />
 
 </td>
 </tr>
