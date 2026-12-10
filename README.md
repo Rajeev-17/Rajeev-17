@@ -2,7 +2,7 @@
 <tr>
 <td width="40%" valign="top" align="center">
 
-<img src="./assets/yuji.jpg" alt="Profile banner" width="100%" />
+<img src="./Yuji Itadori Minimal Wallpaper _ Jujutsu Kaisen Red Aesthetic Anime 4K.jpg" alt="Profile banner" width="100%" />
 
 </td>
 <td width="60%" valign="top">
