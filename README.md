@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Reading banner" width="100%" />
+  <img src="./download (7).jpg" alt="Reading banner" width="100%" />
 </p>
 
 # Hey there! 👋
