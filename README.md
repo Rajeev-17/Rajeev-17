@@ -45,22 +45,6 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-<h3>🚀 Featured Projects</h3>
-
-<ul>
-<li><b>AI Media Detector</b>: React, Node.js, Hugging Face API, ViT/CLIP models</li>
-<li><b>ITI Admin Panel</b>: MERN stack, MongoDB Atlas, Cloudinary</li>
-<li><b>Tosa UI/UX Library</b>: reusable React component library</li>
-<li><b>Versatile Website Builder</b>: React, Tailwind CSS</li>
-</ul>
-
-<h3>🏆 Achievements</h3>
-
-<ul>
-<li>🥉 <b>3rd Place</b>, Hack With Uttar Pradesh (national-level hackathon)</li>
-<li>🎯 <b>Vice President</b>, Technovate Coding Club</li>
-</ul>
-
 </td>
 </tr>
 </table>
