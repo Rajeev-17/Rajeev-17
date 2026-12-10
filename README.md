@@ -1,6 +1,11 @@
-<p align="center">
-  <img src="./Yuji Itadori Minimal Wallpaper _ Jujutsu Kaisen Red Aesthetic Anime 4K.jpg" alt="Reading banner" width="100%" />
-</p>
+<table>
+<tr>
+<td width="40%" valign="top" align="center">
+
+<img src="./assets/yuji.jpg" alt="Profile banner" width="100%" />
+
+</td>
+<td width="60%" valign="top">
 
 # Hey there! 👋
 
@@ -24,3 +29,7 @@ If you want to see what I'm working on, check out **[my LinkedIn](https://linked
 - 🎓 Vice President of **Technovate Coding Club**
 - 🤖 Interested in **Web3, Generative AI, and blockchain**
 - 📖 **Hobbies:** reading, building web apps, and exploring new tech
+
+</td>
+</tr>
+</table>
